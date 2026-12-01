@@ -1,0 +1,18 @@
+Package: tuicode
+Architecture: arm64
+Version: 0.9.29
+Priority: optional
+Section: editors
+Maintainer: mentaldesk <https://github.com/mentaldesk/TuiCode/issues>
+Installed-Size: 23492
+Depends: libc6 (>= 2.35)
+Suggests: wl-clipboard | xclip
+Filename: pool/main/tuicode/tuicode_0.9.29_arm64.deb
+Size: 10960224
+MD5sum: a1fb3217daa851d7d75994c0bc2705db
+SHA1: 1d8a3ae2429449953df5302c61d8975ceb46f56c
+SHA256: e1fc25e7c2e2b8662efb6086c64bacb9537325f30cbb30e7f48156dcc87b73d3
+SHA512: c90972505e3b0707ff7887bb26739dd1148d3d5ae67f70526bedacd0f2f3ad9e1d7dc9b7b65028e7814ccc67357571eaae591b35379e50341a064a68841722b1
+Homepage: https://github.com/mentaldesk/TuiCode
+Description: Minimalist terminal code editor for working over SSH
+
