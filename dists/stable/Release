@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 17 Dec 2026 06:21:53 +0000
+Label: mentaldesk
+Origin: mentaldesk
+Suite: stable
+MD5Sum:
+ 653bf67b827c09c514141889b1653cda              718 main/binary-amd64/Packages
+ 606dc3b7924e157ec32a6ca4b9da54af              498 main/binary-amd64/Packages.gz
+ 8d1798423ac5fbf90c8a0961af3f455f              718 main/binary-arm64/Packages
+ dd32034dc66442fb7d98e0c8f3affe00              497 main/binary-arm64/Packages.gz
+SHA1:
+ 29ce7a9688912fa7926322474a22f0d2dd41cf78              718 main/binary-amd64/Packages
+ c5972f2ebcf2cd0fc4d56fd7e2f370cbd299a2bf              498 main/binary-amd64/Packages.gz
+ c861393c8d002ab089f93603042b6a5551774bc9              718 main/binary-arm64/Packages
+ c9e24ebd5771a7506f8def066df2ec3f0b23f38e              497 main/binary-arm64/Packages.gz
+SHA256:
+ 28a35cef6172bd0b753d4372f598284d74149ce88fd7b3d1e9d3665cc57dbf91              718 main/binary-amd64/Packages
+ e57a8a5d753e9faa3ddd85fe72a806164efdb46768c103935d7b02d2551c656f              498 main/binary-amd64/Packages.gz
+ 1a60ad9b6a7eb673ef87449215b8c1fa4079056567e6e890942051a1926d2b52              718 main/binary-arm64/Packages
+ 0ba3f2cb62628d73769de9eee23dfb41f95f77c814385e7c2cc6ceb06b803119              497 main/binary-arm64/Packages.gz
+SHA512:
+ a336c1b8d25d521ba58bfd0d54b7132ede2a2c909d697f85256db0eed6376d6200ac4392a23e4eedd9ca82c48f97a485a63e76712ebd6d202fb1a41d07d9f7eb              718 main/binary-amd64/Packages
+ 95a3e97579ef0a418a4519c561b1fea0f501b7497afee730ced4739ffcecc4c30803d571721c0caaf0539c9c3f42f8c770571caa122b433ae6cf9eb1dd26264b              498 main/binary-amd64/Packages.gz
+ 7eb51f69ae2c5b3f7dbc98d00b6e5edfe899e951464f8d250bd09673b3aa02f11586ecc2ba8837882fc587a826bdce952d79cf3ab85adf134e24450e258f6346              718 main/binary-arm64/Packages
+ cc939f0614dcf29545af3c6b0d3767401e6e036f572e286b8290101de1990e1a4869a7a6772ef81c1dda60c4935357f5e09054c5641dac2441bd0043bd444f79              497 main/binary-arm64/Packages.gz
